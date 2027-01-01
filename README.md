@@ -26,10 +26,12 @@ The pronunciation I've chosen for the name is "*Estuario Ni-Nana*", with a Japan
 This project is what I like to call recreational programming. For it to feel rewarding, all of the implementation must be done by hand, zero vibe-coding allowed.
 
 ## Progress Gallery
-Empty for now, come back soon!
+![Postcard 001](postcards/postcard001.png)
+
+You could call this a pitch black night at the estuary. I call it "I was too sleepy and decided to call the coding session here."
 
 ## Building and running
-There's nothing of what I've shared here that is near a state of being compilable or runnable. Sorry!
+Check out `code/build.sh`. You will probably want to change the target architecture at least. After that, `./build.sh debug` from within the code directory should get you an executable at `build/`. 
 
 ## Licensing
 
