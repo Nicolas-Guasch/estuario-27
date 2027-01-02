@@ -13,7 +13,7 @@ EXE_NAME="estuario-27"
 
 # Core Flags (i7 3770K targeted Optimization)
 CLANG_FLAGS="-g -std=gnu23 -DDEBUG"
-CLANG_WARN_FLAGS="-Wall -Wextra -Wshadow -Wconversion -Wsign-conversion -Wpedantic -Werror -Wno-unused-parameter"
+CLANG_WARN_FLAGS="-Wall -Wextra -Wshadow -Wconversion -Wsign-conversion -Wtautological-unsigned-zero-compare -Wpedantic -Werror -Wno-unused-parameter"
 CLANG_SANITIZE="-fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=undefined"
 CLANG_FLAGS_OPT="-std=c23 -O3 -march=ivybridge"
 
