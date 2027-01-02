@@ -30,6 +30,10 @@ This project is what I like to call recreational programming. For it to feel rew
 
 You could call this a pitch black night at the estuary. I call it "I was too sleepy and decided to call the coding session here."
 
+![Postcard 002](postcards/postcard002.png)
+
+A point of light appears over the horizon. What could it be? We have the first drawing routine now!
+
 ## Building and running
 Check out `code/build.sh`. You will probably want to change the target architecture at least. After that, `./build.sh debug` from within the code directory should get you an executable at `build/`. 
 
